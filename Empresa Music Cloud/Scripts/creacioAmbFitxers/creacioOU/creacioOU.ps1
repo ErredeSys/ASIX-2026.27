@@ -1,4 +1,5 @@
 #Crear múltiples OU dins de la ruta especificada, sense crear-ne que ja existeixin.
+
 $FitxerLog = "C:\Users\nikro\ASO\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
 
 param(
@@ -13,11 +14,25 @@ function Escriure-Log {
     )
 
     $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    $text = "$data [$Tipus] $Missatge"
+    
+    switch ($Tipus) {
+        "INFO" {
+            Write-Information $text -InformationAction Continue
+        }
 
-    Add-Content `
-        -Path ".\registre.log" `
-        -Value "$data [$Tipus] $Missatge"
+        "WARN" {
+            Write-Warning $text
+        }
+
+        "ERR" {
+            Write-Error $text
+        }
+    }
+
+    Add-Content -Path $FitxerLog -Value $text
 }
+
 
 Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execució de l'script de creació d'OU"
 
