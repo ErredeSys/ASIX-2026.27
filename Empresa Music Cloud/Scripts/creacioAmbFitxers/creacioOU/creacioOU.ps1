@@ -90,4 +90,4 @@ Import-Csv $fitxer | ForEach-Object {
         -ruta $_.Ruta
 }
 
-Escriure-Log -Tipus "INFO" -Missatge "Final de l'execució de l'script"
+Escriure-Log -Tipus "INFO" -Missatge "Final de l'execucio de l'script"

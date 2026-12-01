@@ -1,0 +1,26 @@
+2026-12-01 17:20:37 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-01 17:20:37 [INFO] Final de l'execució de l'script
+2026-12-01 17:22:44 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-01 17:22:44 [INFO] Final de l'execució de l'script
+2026-12-01 17:28:25 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-01 17:28:25 [WARN] L'OU 'Usuaris' ja existeix
+2026-12-01 17:28:25 [WARN] L'OU 'Direccio' ja existeix
+2026-12-01 17:28:25 [WARN] L'OU 'Administracio' ja existeix
+2026-12-01 17:28:26 [INFO] OU 'SuportTecnic' creada correctament a 'OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'ProduccioMusical' creada correctament a 'OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Informatica' creada correctament a 'OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [WARN] L'OU 'Grups' ja existeix
+2026-12-01 17:28:26 [WARN] L'OU 'Equips' ja existeix
+2026-12-01 17:28:26 [INFO] OU 'OrdinadorsSobretaula' creada correctament a 'OU=Equips,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Impresores' creada correctament a 'OU=Equips,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Portatils' creada correctament a 'OU=Equips,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Mobils' creada correctament a 'OU=Equips,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [WARN] L'OU 'Servidors' ja existeix
+2026-12-01 17:28:26 [INFO] OU 'Xarxa' creada correctament a 'OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Routers' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Switchs' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'Firewalls' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'NAS' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'SAIS' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] OU 'ComptesAplicacions' creada correctament a 'OU=MusicCloud,DC=musiccloud,DC=local'
+2026-12-01 17:28:26 [INFO] Final de l'execucio de l'script
