@@ -1,11 +1,11 @@
 #Crear múltiples OU dins de la ruta especificada, sense crear-ne que ja existeixin.
 
-$FitxerLog = "C:\Users\nikro\ASO\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
-
 param(
     [Parameter(Mandatory=$true)]
     [string]$fitxer
 )
+
+$FitxerLog = "C:\Users\nikro\ASO\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
 
 function Escriure-Log {
     param(
@@ -34,7 +34,7 @@ function Escriure-Log {
 }
 
 
-Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execució de l'script de creació d'OU"
+Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execucio de l'script de creació d'OU"
 
 function Existeix-OU {
     param(
