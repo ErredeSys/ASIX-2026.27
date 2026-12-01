@@ -5,7 +5,7 @@ param(
     [string]$fitxer
 )
 
-$FitxerLog = "C:\Users\nikro\ASO\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
+$FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
 
 function Escriure-Log {
     param(
