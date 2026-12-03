@@ -24,3 +24,25 @@
 2026-12-01 17:28:26 [INFO] OU 'SAIS' creada correctament a 'OU=Xarxa,OU=MusicCloud,DC=musiccloud,DC=local'
 2026-12-01 17:28:26 [INFO] OU 'ComptesAplicacions' creada correctament a 'OU=MusicCloud,DC=musiccloud,DC=local'
 2026-12-01 17:28:26 [INFO] Final de l'execucio de l'script
+2026-12-03 15:19:47 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-03 15:19:51 [WARN] L'OU 'Usuaris' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Direccio' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Administracio' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'SuportTecnic' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'ProduccioMusical' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Informatica' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Grups' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Equips' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'OrdinadorsSobretaula' ja existeix
+2026-12-03 15:19:51 [WARN] L'OU 'Impresores' ja existeix
+2026-12-03 15:19:52 [WARN] L'OU 'Portatils' ja existeix
+2026-12-03 15:19:52 [WARN] L'OU 'Mobils' ja existeix
+2026-12-03 15:19:52 [WARN] L'OU 'Servidors' ja existeix
+2026-12-03 15:19:52 [WARN] L'OU 'Xarxa' ja existeix
+2026-12-03 15:19:57 [WARN] L'OU 'Routers' ja existeix
+2026-12-03 15:19:57 [WARN] L'OU 'Switchs' ja existeix
+2026-12-03 15:19:57 [WARN] L'OU 'Firewalls' ja existeix
+2026-12-03 15:19:57 [WARN] L'OU 'NAS' ja existeix
+2026-12-03 15:19:58 [WARN] L'OU 'SAIS' ja existeix
+2026-12-03 15:19:58 [WARN] L'OU 'ComptesAplicacions' ja existeix
+2026-12-03 15:19:58 [INFO] Final de l'execucio de l'script
