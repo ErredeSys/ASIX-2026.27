@@ -21,3 +21,21 @@ El resultat ha estat correcta i m'ha mostrat totes les OU correctament creades. 
 > Get-ADOrganizationalUnit -Filter * -SearchBase "OU=MusicCloud,DC=musiccloud,DC=local" | Select-Object Name, DistinguishedName
 
 El resultat ha estat correcta ja que no s'ha duplicat cap OU i s'han registrat tots els warnings al fitxer dels logs.
+
+# Prova 3: Verificar que si la ruta es incorrecte o no existeix, no es crein les OUs i registri els ERR logs.
+
+## He executat aquesta comanda:
+
+> Dins el directori creacioOU: .\creacioOU.ps1 -fitxer ".\dades\dadesOUNO.csv"
+
+## Per verificar-ho, he utilitzat les següents comandes:
+
+> Get-ADOrganizationalUnit -Identity "OU=Incorrecte,OU=MusicClaude,DC=musiccloud,DC=local"
+> Get-ADOrganizationalUnit -Identity "OU=Direccio,OU=Usuarios,OU=MusicCloud,DC=musiccloud,DC=local"
+
+El resultat ha sigut un error ja que com la ruta era incorrecta, no s'ha creat cap OU. A més, he verificat que en el fitxer dels logs apareixen els ERR.
+
+Aquest és l'error que ha mostrat al buscar qualsevol de les OUs que hem intentat crear abans:
+
+    Get-ADOrganizationalUnit: No se encuentra el objeto de directorio.
+
