@@ -50,3 +50,7 @@
 2026-12-03 15:24:48 [ERR] Error en crear l'OU 'Incorrecte'
 2026-12-03 15:25:01 [ERR] Error en crear l'OU 'Direccio'
 2026-12-03 15:25:01 [INFO] Final de l'execucio de l'script
+2026-12-03 15:34:10 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-03 15:34:10 [ERR] Error en crear l'OU ''
+2026-12-03 15:34:10 [ERR] Error en crear l'OU ''
+2026-12-03 15:34:10 [INFO] Final de l'execucio de l'script

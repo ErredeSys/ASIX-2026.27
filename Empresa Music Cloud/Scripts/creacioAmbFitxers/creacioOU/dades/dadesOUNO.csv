@@ -1,3 +1,3 @@
-Nom,Ruta
-Incorrecte,"OU=MusicClaude,DC=musiccloud,DC=local"
-Direccio,"OU=Usuarios,OU=MusicCloud,DC=musiccloud,DC=local"
+NomOU,Ruta
+Usuaris,"OU=MusicCloud,DC=musiccloud,DC=local"
+Direccio,"OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
