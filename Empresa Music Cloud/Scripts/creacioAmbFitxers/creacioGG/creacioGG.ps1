@@ -3,6 +3,9 @@ param(
     [string]$fitxer
 )
 
+$FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioGG\logsGGregistre.log"
+
+
 function Escriure-Log {
     param(
         [string]$Tipus,
@@ -10,10 +13,23 @@ function Escriure-Log {
     )
 
     $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
+    $text = "$data [$Tipus] $Missatge"
+    
+    switch ($Tipus) {
+        "INFO" {
+            Write-Information $text -InformationAction Continue
+        }
 
-    Add-Content `
-        -Path ".\registre.log" `
-        -Value "$data [$Tipus] $Missatge"
+        "WARN" {
+            Write-Warning $text
+        }
+
+        "ERR" {
+            Write-Error $text
+        }
+    }
+
+    Add-Content -Path $FitxerLog -Value $text
 }
 
 function Existeix-Grup {
@@ -67,9 +83,18 @@ function Crear-Grup {
     }
 }
 
-Import-Csv $fitxer | ForEach-Object {
+
+
+try {
+    Import-Csv $fitxer | ForEach-Object {
 
     Crear-Grup `
         -Nom $_.Nom `
         -Ruta $_.Ruta
+    }
+}
+catch {
+    Escriure-Log `
+        -Tipus "ERR" `
+        -Missatge "No s'ha pogut llegir el fitxer CSV '$fitxer'"
 }
