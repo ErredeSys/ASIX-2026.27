@@ -51,3 +51,12 @@ Aquest és l'error que ha mostrat al buscar qualsevol de les OUs que hem intenta
 
 El resultat han sigut varis logs ERR mostrant que no han pogut crear la OU ' '. Es mostra aquest error ja que no troba la columna nom ja que està mal escrita al csv. També he verificat que no s'han creat utilitzant la comanda.
 
+# Prova 5: CSV sense la columna ruta
+
+## He executat aquesta comanda:
+
+> Dins el directori creacioOU: .\creacioOU.ps1 -fitxer ".\dades\dadesOUNO.csv"
+
+## Per verificar-ho, he mirat el fitxer dels logs i l'arbre de les OUs verificant que no ha pogut crear les OUs ja que la columna ruta no existeix en el csv.
+
+Resultat esperat, es mostren els ERR logs i no es creen les OUs.

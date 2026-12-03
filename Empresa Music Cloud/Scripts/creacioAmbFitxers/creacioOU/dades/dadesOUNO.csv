@@ -1,3 +1,4 @@
-NomOU,Ruta
-Usuaris,"OU=MusicCloud,DC=musiccloud,DC=local"
-Direccio,"OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Nom
+Usuaris
+Direccio
+Externs
