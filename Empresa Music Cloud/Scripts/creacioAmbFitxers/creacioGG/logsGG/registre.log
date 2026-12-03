@@ -16,3 +16,12 @@
 2026-12-03 16:14:58 [INFO] Grup 'ResponsablesDepartament' creat correctament
 2026-12-03 16:14:58 [INFO] Grup 'AdministradorsSistema' creat correctament
 2026-12-03 16:14:58 [INFO] Grup 'UsuarisExterns' creat correctament
+2026-12-03 16:20:44 [WARN] El grup 'Direccio' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'Administracio' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'SuportTecnic' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'ProduccioMusical' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'Informatica' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'UsuarisEstandard' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'ResponsablesDepartament' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'AdministradorsSistema' ja existeix
+2026-12-03 16:20:44 [WARN] El grup 'UsuarisExterns' ja existeix
