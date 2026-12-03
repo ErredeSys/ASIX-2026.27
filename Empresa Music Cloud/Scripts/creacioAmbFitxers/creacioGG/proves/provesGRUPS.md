@@ -61,3 +61,13 @@ I he pogut verificar que s'ha registrat un log ERR on diu que no s'ha pogut crea
 ## Per verificar-ho, he revisat el log i l'error que m'ha mostrat el terminal. 
 
 Error: No s'ha pogut llegir el fitxer CSV '.\dades\dadesGRUPSinexistent.csv'
+
+# Prova 5: CSV mal format
+
+## He modificat el csv dadesgrupsno i he executat:
+
+> .\creacioGG.ps1 -fitxer ".\dades\dadesGRUPSNO.csv"
+
+## Per verificar-ho, he revisat el log i l'error que m'ha mostrat el terminal. 
+
+Error: [ERR] No s'ha pogut llegir el fitxer CSV '.\dades\dadesGRUPSNO.csv'
