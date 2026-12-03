@@ -59,3 +59,8 @@
 2026-12-03 15:39:03 [ERR] Error en crear l'OU 'Direccio'
 2026-12-03 15:39:04 [ERR] Error en crear l'OU 'Externs'
 2026-12-03 15:39:04 [INFO] Final de l'execucio de l'script
+2026-12-03 15:43:23 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-03 15:43:23 [INFO] Final de l'execucio de l'script
+2026-12-03 15:46:28 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-03 15:46:28 [ERR] No s'ha pogut llegir el fitxer CSV '.\dades\dadessOUNO.csv'
+2026-12-03 15:46:29 [INFO] Final de l'execucio de l'script

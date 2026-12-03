@@ -60,3 +60,19 @@ El resultat han sigut varis logs ERR mostrant que no han pogut crear la OU ' '. 
 ## Per verificar-ho, he mirat el fitxer dels logs i l'arbre de les OUs verificant que no ha pogut crear les OUs ja que la columna ruta no existeix en el csv.
 
 Resultat esperat, es mostren els ERR logs i no es creen les OUs.
+
+# Prova 6: Intentar executar l'script indicant la ruta del csv incorrecte
+
+## He executat aquesta comanda:
+
+> Dins el directori creacioOU: .\creacioOU.ps1 -fitxer ".\dades\dadessOUNO.csv"
+
+## Per verificar-ho, he mirat l'error que surt al terminal i he verificat els logs.
+
+El resultat en aquest cas no es el que esperava ja que no m'ha mostrat cap log ERR al fitxer dels logs. Per solucionar-ho, he modificat l'script fent un try catch, i en cas de que no trobi la ruta del fitxer, que guardi un log ERR.
+
+## Prova 6 v2 amb l'script modificat
+
+En aquest cas, quan he executat l'script ha registrat el log i no m'ha permès crear les OUs. El log que mostra és:
+
+> 2026-12-03 15:46:28 [ERR] No s'ha pogut llegir el fitxer CSV '.\dades\dadessOUNO.csv'

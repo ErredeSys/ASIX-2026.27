@@ -83,11 +83,18 @@ function Crear-OU {
     }
 }
 
-Import-Csv $fitxer | ForEach-Object {
+try {
+    Import-Csv $fitxer -ErrorAction Stop | ForEach-Object {
 
-    Crear-OU `
-        -nom $_.Nom `
-        -ruta $_.Ruta
+        Crear-OU `
+            -nom $_.Nom `
+            -ruta $_.Ruta
+    }
+}
+catch {
+    Escriure-Log `
+        -Tipus "ERR" `
+        -Missatge "No s'ha pogut llegir el fitxer CSV '$fitxer'"
 }
 
 Escriure-Log -Tipus "INFO" -Missatge "Final de l'execucio de l'script"
