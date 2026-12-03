@@ -51,3 +51,13 @@ El resultat ha estat aquest:
 > Get-ADGroup: No se puede encontrar un objeto con la identidad 'GGerror' en 'DC=musiccloud,DC=local'. 
 
 I he pogut verificar que s'ha registrat un log ERR on diu que no s'ha pogut crear el grup.
+
+# Prova 4: Fitxer CSV inexistent
+
+## He executat aquesta comanda:
+
+> .\creacioGG.ps1 -fitxer ".\dades\dadesGRUPSinexistent.csv"
+
+## Per verificar-ho, he revisat el log i l'error que m'ha mostrat el terminal. 
+
+Error: No s'ha pogut llegir el fitxer CSV '.\dades\dadesGRUPSinexistent.csv'
