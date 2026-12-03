@@ -25,3 +25,4 @@
 2026-12-03 16:20:44 [WARN] El grup 'ResponsablesDepartament' ja existeix
 2026-12-03 16:20:44 [WARN] El grup 'AdministradorsSistema' ja existeix
 2026-12-03 16:20:44 [WARN] El grup 'UsuarisExterns' ja existeix
+2026-12-03 16:30:29 [ERR] Error en crear el grup 'GGerror'
