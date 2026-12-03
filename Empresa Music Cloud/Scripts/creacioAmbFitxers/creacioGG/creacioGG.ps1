@@ -37,16 +37,11 @@ function Existeix-Grup {
         [string]$Nom
     )
 
-    try {
-        Get-ADGroup `
-            -Filter "Name -eq '$Nom'" `
-            -ErrorAction Stop
-
+    if (Get-ADGroup -Filter "Name -eq '$Nom'") {
         return $true
     }
-    catch {
-        return $false
-    }
+
+    return $false
 }
 
 function Crear-Grup {

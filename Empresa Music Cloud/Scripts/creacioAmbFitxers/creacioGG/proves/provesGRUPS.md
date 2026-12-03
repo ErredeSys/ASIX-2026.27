@@ -6,8 +6,20 @@
 
 ## Per verificar-ho, he utilitzat la següent comanda:
 
-> Get-ADGroup -Filter * -SearchBase "OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local"
+> Get-ADGroup -Filter * -SearchBase "OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local" | Select-Object Name, DistinguishedName
 
 El resultat ha estat que els grups ja existien. Pero revisant quins grups existeixen dins la OU, no em surt cap grup.
 
-# Prova 1 v2:
+# Prova 1 v2: He tret el try i el catch de la funció Existeix-Grup i he revisat que faltava una \ a la ruta del fitxers logs.
+
+## Comprovació
+
+## He executat aquesta comanda:
+
+> Dins el directori creacioGG: .\creacioGG.ps1 -fitxer ".\dades\dadesGRUPSOK.csv"
+
+## Per verificar-ho, he utilitzat la següent comanda:
+
+> Get-ADGroup -Filter * -SearchBase "OU=Grups,OU=MusicCloud,DC=musiccloud,DC=local" | Select-Object Name, DistinguishedName
+
+El resultat ha estat correcta ja que m'ha mostrat els grups creats i no ha sortit cap error en els logs.
