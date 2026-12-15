@@ -102,3 +102,25 @@
 2026-12-15 16:04:43 [WARN] L'OU 'NAS' ja existeix
 2026-12-15 16:04:43 [WARN] L'OU 'SAIS' ja existeix
 2026-12-15 16:04:49 [INFO] Final de l'execucio de l'script
+2026-12-15 16:10:57 [INFO] Inici de l'execucio de l'script de creació d'OU
+2026-12-15 16:10:58 [WARN] L'OU 'Usuaris' ja existeix
+2026-12-15 16:10:58 [WARN] L'OU 'Direccio' ja existeix
+2026-12-15 16:10:58 [WARN] L'OU 'Administracio' ja existeix
+2026-12-15 16:10:58 [WARN] L'OU 'SuportTecnic' ja existeix
+2026-12-15 16:10:59 [WARN] L'OU 'ProduccioMusical' ja existeix
+2026-12-15 16:10:59 [WARN] L'OU 'Informatica' ja existeix
+2026-12-15 16:10:59 [WARN] L'OU 'Grups' ja existeix
+2026-12-15 16:10:59 [WARN] L'OU 'Equips' ja existeix
+2026-12-15 16:10:59 [WARN] L'OU 'OrdinadorsSobretaula' ja existeix
+2026-12-15 16:11:00 [WARN] L'OU 'Impresores' ja existeix
+2026-12-15 16:11:00 [WARN] L'OU 'Portatils' ja existeix
+2026-12-15 16:11:00 [WARN] L'OU 'Mobils' ja existeix
+2026-12-15 16:11:00 [WARN] L'OU 'Servidors' ja existeix
+2026-12-15 16:11:01 [WARN] L'OU 'Xarxa' ja existeix
+2026-12-15 16:11:01 [WARN] L'OU 'Routers' ja existeix
+2026-12-15 16:11:01 [WARN] L'OU 'Switchs' ja existeix
+2026-12-15 16:11:02 [WARN] L'OU 'Firewalls' ja existeix
+2026-12-15 16:11:02 [WARN] L'OU 'NAS' ja existeix
+2026-12-15 16:11:02 [WARN] L'OU 'SAIS' ja existeix
+2026-12-15 16:11:02 [WARN] L'OU 'ComptesAplicacions' ja existeix
+2026-12-15 16:11:02 [INFO] Final de l'execucio de l'script

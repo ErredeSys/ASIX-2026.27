@@ -1,11 +1,11 @@
-Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1"
-
 param(
     [Parameter(Mandatory=$true)]
     [string]$fitxer
 )
 
 $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioGG\logsGG\registre.log"
+
+Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1"
 
 function Existeix-Grup {
     param(

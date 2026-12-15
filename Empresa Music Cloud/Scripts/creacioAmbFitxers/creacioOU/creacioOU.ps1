@@ -9,10 +9,6 @@ $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\cr
 
 Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1" -DisableNameChecking
 
-
-
-
-
 Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execucio de l'script de creació d'OU"
 
 function Existeix-OU {
