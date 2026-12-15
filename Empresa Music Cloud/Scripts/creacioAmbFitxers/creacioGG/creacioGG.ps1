@@ -1,36 +1,11 @@
+Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1"
+
 param(
     [Parameter(Mandatory=$true)]
     [string]$fitxer
 )
 
 $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioGG\logsGG\registre.log"
-
-
-function Escriure-Log {
-    param(
-        [string]$Tipus,
-        [string]$Missatge
-    )
-
-    $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-    $text = "$data [$Tipus] $Missatge"
-    
-    switch ($Tipus) {
-        "INFO" {
-            Write-Information $text -InformationAction Continue
-        }
-
-        "WARN" {
-            Write-Warning $text
-        }
-
-        "ERR" {
-            Write-Error $text
-        }
-    }
-
-    Add-Content -Path $FitxerLog -Value $text
-}
 
 function Existeix-Grup {
     param(

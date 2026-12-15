@@ -1,38 +1,13 @@
 #Crear múltiples OU dins de la ruta especificada, sense crear-ne que ja existeixin.
 
+Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1"
+
 param(
     [Parameter(Mandatory=$true)]
     [string]$fitxer
 )
 
 $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
-
-function Escriure-Log {
-    param(
-        [string]$Tipus,
-        [string]$Missatge
-    )
-
-    $data = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-    $text = "$data [$Tipus] $Missatge"
-    
-    switch ($Tipus) {
-        "INFO" {
-            Write-Information $text -InformationAction Continue
-        }
-
-        "WARN" {
-            Write-Warning $text
-        }
-
-        "ERR" {
-            Write-Error $text
-        }
-    }
-
-    Add-Content -Path $FitxerLog -Value $text
-}
-
 
 Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execucio de l'script de creació d'OU"
 
