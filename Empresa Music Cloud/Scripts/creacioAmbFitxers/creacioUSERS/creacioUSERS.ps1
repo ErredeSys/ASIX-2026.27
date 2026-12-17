@@ -81,6 +81,8 @@ function Crear-Usuari {
     }
 }
 
+Verificar-Columnes -Fitxer $fitxer
+
 Import-Csv $fitxer | ForEach-Object {
 
     Crear-Usuari `
