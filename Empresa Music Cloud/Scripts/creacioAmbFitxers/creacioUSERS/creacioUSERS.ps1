@@ -5,7 +5,7 @@ param(
 
 $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioUSERS\logsUSERS\registre.log"
 
-Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1"
+Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1" -DisableNameChecking -Force
 
 function Existeix-Usuari {
     param(

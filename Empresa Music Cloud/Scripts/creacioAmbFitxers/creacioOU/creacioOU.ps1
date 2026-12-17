@@ -7,9 +7,9 @@ param(
 
 $FitxerLog = "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\creacioAmbFitxers\creacioOU\logsOU\registre.log"
 
-Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1" -DisableNameChecking
+Import-Module "C:\Users\Administrador\ASIX-2026.27\Empresa Music Cloud\Scripts\Moduls\Logs\log.psm1" -DisableNameChecking -Force
 
-Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execucio de l'script de creació d'OU"
+Escriure-Log -Tipus "INFO" -Missatge "Inici de l'execucio de l'script de creació d'OU" -FitxerLog "$FitxerLog"
 
 function Existeix-OU {
     param(
@@ -42,19 +42,22 @@ function Crear-OU {
 
             Escriure-Log `
                 -Tipus "INFO" `
-                -Missatge "OU '$nom' creada correctament a '$ruta'"
+                -Missatge "OU '$nom' creada correctament a '$ruta'" `
+                -FitxerLog "$FitxerLog"
         }
         catch {
             Escriure-Log `
                 -Tipus "ERR" `
-                -Missatge "Error en crear l'OU '$nom'"
+                -Missatge "Error en crear l'OU '$nom'" `
+                -FitxerLog "$FitxerLog"
         }
     }
     else {
 
         Escriure-Log `
             -Tipus "WARN" `
-            -Missatge "L'OU '$nom' ja existeix"
+            -Missatge "L'OU '$nom' ja existeix" `
+            -FitxerLog "$FitxerLog"
     }
 }
 
@@ -69,7 +72,8 @@ try {
 catch {
     Escriure-Log `
         -Tipus "ERR" `
-        -Missatge "No s'ha pogut llegir el fitxer CSV '$fitxer'"
+        -Missatge "No s'ha pogut llegir el fitxer CSV '$fitxer'" `
+        -FitxerLog "$FitxerLog"
 }
 
-Escriure-Log -Tipus "INFO" -Missatge "Final de l'execucio de l'script"
+Escriure-Log -Tipus "INFO" -Missatge "Final de l'execucio de l'script" -FitxerLog "$FitxerLog"

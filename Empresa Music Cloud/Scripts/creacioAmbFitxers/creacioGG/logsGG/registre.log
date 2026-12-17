@@ -28,3 +28,21 @@
 2026-12-03 16:30:29 [ERR] Error en crear el grup 'GGerror'
 2026-12-03 16:36:00 [ERR] No s'ha pogut llegir el fitxer CSV '.\dades\dadesGRUPSinexistent.csv'
 2026-12-03 16:39:42 [ERR] No s'ha pogut llegir el fitxer CSV '.\dades\dadesGRUPSNO.csv'
+2026-12-15 17:47:14 [WARN] El grup 'Direccio' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'Administracio' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'SuportTecnic' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'ProduccioMusical' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'Informatica' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'UsuarisEstandard' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'ResponsablesDepartament' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'AdministradorsSistema' ja existeix
+2026-12-15 17:47:15 [WARN] El grup 'UsuarisExterns' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'Direccio' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'Administracio' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'SuportTecnic' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'ProduccioMusical' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'Informatica' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'UsuarisEstandard' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'ResponsablesDepartament' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'AdministradorsSistema' ja existeix
+2026-12-17 15:29:04 [WARN] El grup 'UsuarisExterns' ja existeix
