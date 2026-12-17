@@ -54,7 +54,7 @@ function Crear-Usuari {
 
             Escriure-Log `
                 -Tipus "ERR" `
-                -Missatge "Error en crear l'usuari '$SamAccountName'"
+                -Missatge "Error en crear l'usuari '$SamAccountName'"  `
                 -FitxerLog $FitxerLog
         }
     }
@@ -62,7 +62,7 @@ function Crear-Usuari {
 
         Escriure-Log `
             -Tipus "WARN" `
-            -Missatge "L'usuari '$SamAccountName' ja existeix"
+            -Missatge "L'usuari '$SamAccountName' ja existeix" `
             -FitxerLog $FitxerLog
     }
 }
