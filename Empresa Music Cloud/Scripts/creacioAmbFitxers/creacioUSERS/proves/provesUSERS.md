@@ -54,3 +54,17 @@ El resultat no ha estat l'esperat, ja que s'ha creat un usuari dels 7 que he pro
 > Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSNO.csv"
 
 He revisat els logs, i en aquest cas m'ha mostrat que les columnes del CSV eren incorrectes i, per tant, no s'han creat els usuaris.
+
+# Prova 5: CSV sense la columna Ruta
+
+## He executat la següent comanda:
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSNO.csv"
+
+## Per verificar-ho, he mirat els logs i he revisat que no s'han creat els usuaris
+
+Els logs mostra que les columnes del csv son incorrectes, i per tant, no ha pogut crear els usuaris
+
+>Get-ADUser -Filter * -SearchBase "OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local" -SearchScope Subtree | Select-Object Name, SamAccountName, Enabled, DistinguishedName
+
+He executat aquesta comanda, i no m'ha mostrat cap usari.

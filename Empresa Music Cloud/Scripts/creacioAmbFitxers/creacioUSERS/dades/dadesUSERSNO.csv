@@ -1,4 +1,4 @@
-Nom,Cognom,SamAccount,Ruta
+Nom,Cognom,SamAccountName
 Albert,Ciurans,aciurans,"OU=Direccio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
 Roger,Tornil,rtornil,"OU=Direccio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
 
