@@ -34,5 +34,8 @@ El resultat ha estat correcte ja que no s'han duplicat els usuaris, i els logs h
 
 El resultat ha estat l'esperat, es mostren logs ERR dient error en crear els usuaris i no es creen els usuaris.
 
+## Prova v3.2:
+
+> 2026-12-17 16:28:40 [ERR] Error en crear l'usuari 'mmarti'
 
 
