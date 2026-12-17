@@ -24,6 +24,20 @@ function Existeix-Usuari {
     }
 }
 
+function Verificar-Columnes {
+    param(
+        [string]$Fitxer
+    )
+
+    $ColumnesCorrectes = @("Nom", "Cognom", "SamAccountName", "Ruta")
+    $ColumnesCSV = (Get-Content $Fitxer -TotalCount 1).Split(';')
+
+    if (Compare-Object $ColumnesCorrectes $ColumnesCSV -CaseSensitive) {
+        Escriure-Log -Tipus "ERR" -Missatge "Les columnes del CSV no son correctes" -FitxerLog $FitxerLog
+        exit
+    }
+}
+
 function Crear-Usuari {
     param(
         [string]$Nom,

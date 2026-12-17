@@ -48,3 +48,5 @@ El resultat ha estat l'esperat, es mostren logs ERR dient error en crear els usu
 ## Per verificar-ho, he mirat els logs.
 
 El resultat no ha estat l'esperat, ja que s'ha creat un usuari dels 7 que he provat i he de revisar l'script per posar mes verificacions.
+
+# Prova 4.2: 
