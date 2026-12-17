@@ -1,1 +1,26 @@
 # Prova 1: Verificar que l'script funciona i es creen correctament els usuaris
+
+## He executat aquesta comanda:
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSOK.csv"
+
+## Per verificar-ho, he utilitzat la següent comanda
+
+>Get-ADUser -Filter * -SearchBase "OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local" -SearchScope Subtree | Select-Object Name, SamAccountName, Enabled, DistinguishedName
+
+El resultat ha estat correcte ja que m'ha mostrat tots els usuaris i dins quines Ous estan. 
+
+També he mirat els logs per verificar que s'han creat correctament.
+
+# Prova 2: Verificar que l'script és idempotent
+
+## Per verificar-ho, he tornat a executar l'script.
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSOK.csv"
+
+## Per verificar-ho, he utilitzat la següent comanda
+
+>Get-ADUser -Filter * -SearchBase "OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local" -SearchScope Subtree | Select-Object Name, SamAccountName, Enabled, DistinguishedName
+
+El resultat ha estat correcte ja que no s'han duplicat els usuaris, i els logs han sortit amb un WARN avisant que ja existeixen.
+
