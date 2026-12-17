@@ -1,6 +1,10 @@
-Nom,Cognom,SamAccountName,Ruta
-Biel,Ciurans,aciurans,"OU=direcci,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
-Nil,Tornil,rtornil,"OU=drect,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Nom,Cognom,SamAccount,Ruta
+Albert,Ciurans,aciurans,"OU=Direccio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Roger,Tornil,rtornil,"OU=Direccio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
 
-Marc,Marti,mmarti,"OU=hola,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
-Enric,Macias,lmacias,"OU=dmin,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+David,Gasso,dgasso,"OU=Administracio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Laura,Macias,lmacias,"OU=Administracio,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+
+Eric,Birosta,ebirosta,"OU=SuportTecnic,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Arnau,Zuriguel,azuriguel,"OU=SuportTecnic,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"
+Laia,Richart,lrichart,"OU=SuportTecnic,OU=Usuaris,OU=MusicCloud,DC=musiccloud,DC=local"

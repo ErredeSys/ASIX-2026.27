@@ -39,3 +39,12 @@ El resultat ha estat l'esperat, es mostren logs ERR dient error en crear els usu
 > 2026-12-17 16:28:40 [ERR] Error en crear l'usuari 'mmarti'
 
 
+# Prova 4: CSV amb una columna mal escrita
+
+# Modifiquem el csv posant SamAccount i executem la següent comanda:
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSNO.csv"
+
+## Per verificar-ho, he mirat els logs.
+
+El resultat no ha estat l'esperat, ja que s'ha creat un usuari dels 7 que he provat i he de revisar l'script per posar mes verificacions.
