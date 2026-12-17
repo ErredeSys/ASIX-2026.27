@@ -49,4 +49,8 @@ El resultat ha estat l'esperat, es mostren logs ERR dient error en crear els usu
 
 El resultat no ha estat l'esperat, ja que s'ha creat un usuari dels 7 que he provat i he de revisar l'script per posar mes verificacions.
 
-# Prova 4.2: 
+# Prova 4.2: He modificat l'script i he tornat a fer la mateixa prova
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSNO.csv"
+
+He revisat els logs, i en aquest cas m'ha mostrat que les columnes del CSV eren incorrectes i, per tant, no s'han creat els usuaris.
