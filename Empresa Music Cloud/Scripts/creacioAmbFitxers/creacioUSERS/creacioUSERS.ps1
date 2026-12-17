@@ -48,13 +48,14 @@ function Crear-Usuari {
                 -ChangePasswordAtLogon $true `
                 -ErrorAction Stop
 
-            Escriure-Log -Tipus "INFO" -Missatge "Usuari '$SamAccountName' creat correctament"
+            Escriure-Log -Tipus "INFO" -Missatge "Usuari '$SamAccountName' creat correctament" -FitxerLog $FitxerLog
         }
         catch {
 
             Escriure-Log `
                 -Tipus "ERR" `
                 -Missatge "Error en crear l'usuari '$SamAccountName'"
+                -FitxerLog $FitxerLog
         }
     }
     else {
@@ -62,6 +63,7 @@ function Crear-Usuari {
         Escriure-Log `
             -Tipus "WARN" `
             -Missatge "L'usuari '$SamAccountName' ja existeix"
+            -FitxerLog $FitxerLog
     }
 }
 
