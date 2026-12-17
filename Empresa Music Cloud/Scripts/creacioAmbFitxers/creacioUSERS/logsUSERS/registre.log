@@ -73,3 +73,13 @@
 2026-12-17 16:16:12 [WARN] L'usuari 'egalcera' ja existeix
 2026-12-17 16:16:12 [WARN] L'usuari 'tcostas' ja existeix
 2026-12-17 16:16:12 [WARN] L'usuari 'asoriano' ja existeix
+2026-12-17 16:22:01 [WARN] L'usuari 'aciurans' ja existeix
+2026-12-17 16:22:01 [WARN] L'usuari 'rtornil' ja existeix
+2026-12-17 16:22:01 [WARN] L'usuari 'dgasso' ja existeix
+2026-12-17 16:22:01 [WARN] L'usuari 'lmacias' ja existeix
+2026-12-17 16:22:01 [WARN] L'usuari 'ebirosta' ja existeix
+2026-12-17 16:23:04 [ERR] Error en crear l'usuari 'aciurans'
+2026-12-17 16:23:04 [ERR] Error en crear l'usuari 'rtornil'
+2026-12-17 16:23:04 [ERR] Error en crear l'usuari 'dgasso'
+2026-12-17 16:23:04 [ERR] Error en crear l'usuari 'lmacias'
+2026-12-17 16:23:04 [ERR] Error en crear l'usuari 'ebirosta'

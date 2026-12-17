@@ -24,3 +24,15 @@ També he mirat els logs per verificar que s'han creat correctament.
 
 El resultat ha estat correcte ja que no s'han duplicat els usuaris, i els logs han sortit amb un WARN avisant que ja existeixen.
 
+# Prova 3: Verificar que no es creen usuaris si la ruta de l'OU és incorrecta
+
+## He modificat el csv de proves de USERS i he executat l'script.
+
+> Dins el directori creacioUSERES: .\creacioUSERS.ps1 -fitxer ".\dades\dadesUSERSNO.csv"
+
+## Per verificar-ho, he mirat els logs.
+
+El resultat ha estat l'esperat, es mostren logs ERR dient error en crear els usuaris i no es creen els usuaris.
+
+
+
