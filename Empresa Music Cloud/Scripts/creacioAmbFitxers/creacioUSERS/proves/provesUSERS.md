@@ -1,0 +1,1 @@
+# Prova 1: Verificar que l'script funciona i es creen correctament els usuaris
